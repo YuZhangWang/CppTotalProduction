@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/03TotalProduction` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppTotalProduction`](https://github.com/YuZhangWang/CppTotalProduction) |
-| 配套博客 | [Total Production](https://yuzhang.wang/project-cpp-total-production/) |
+| 配套博客 | [Total Production](https://yuzhang.wang/251-cpp-total-production/) |
 
 ## 目录结构
 
@@ -122,7 +122,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Total Production](https://yuzhang.wang/project-cpp-total-production/)
+- 博客文章：[Total Production](https://yuzhang.wang/251-cpp-total-production/)
 - GitHub 仓库：[CppTotalProduction](https://github.com/YuZhangWang/CppTotalProduction)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
